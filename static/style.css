@@ -1,0 +1,138 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 4px;
+  color: #f8fafc;
+}
+
+p {
+  color: #94a3b8;
+}
+
+textarea {
+  width: 100%;
+  padding: 14px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  box-sizing: border-box;
+  resize: vertical;
+  transition: all 0.3s ease;
+}
+
+textarea::placeholder {
+  color: #64748b;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+
+button {
+  margin-top: 14px;
+  padding: 12px 22px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.results {
+  margin-top: 28px;
+}
+
+.hidden {
+  display: none;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: #3b82f6;
+}
+
+.error {
+  color: #f87171;
+  margin-top: 12px;
+  font-weight: 500;
+}
+.hero{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:2.3rem;
+    margin-bottom:8px;
+}
+
+.hero p{
+    max-width:600px;
+    margin:auto;
+    line-height:1.6;
+    color:#94a3b8;
+}
+
+.input-card{
+    margin-bottom:24px;
+}
+
+label{
+    display:block;
+    margin-bottom:10px;
+    color:#cbd5e1;
+    font-size:15px;
+}
+
+ul{
+    margin-top:12px;
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:8px;
+    color:#cbd5e1;
+    line-height:1.5;
+}
